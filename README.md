@@ -1,6 +1,6 @@
 # LLM Evaluation Toolkit
 
-This repository contains a Jupyter Notebook for evaluating Large Language Model (LLM) outputs across multiple dimensions — from text quality to safety — and explaining model behavior.
+This repository contains a Jupyter Notebook for evaluating Large Language Model (LLM) outputs across multiple dimensions, from text quality to safety, and explaining model behavior.
 
 ## Features
 
@@ -45,7 +45,7 @@ pip install numpy pandas scikit‑learn shap transformers matplotlib nltk
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/<your‑username>/<repo‑name>.git
+   git clone https://github.com/debasishbiswal/llm-evaluation-toolkit.git
    cd <repo‑name>
    ```
 2. Open the notebook:
